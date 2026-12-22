@@ -19,6 +19,19 @@
       "Bash(dotnet add *)",
       "Bash(npm install *)",
       "Bash(npm i *)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(git pull *)",
+      "PowerShell(git merge *)",
+      "PowerShell(git rebase *)",
+      "PowerShell(git reset *)",
+      "PowerShell(git restore *)",
+      "PowerShell(git checkout *)",
+      "PowerShell(git switch *)",
+      "PowerShell(git clean *)",
+      "PowerShell(dotnet add *)",
+      "PowerShell(npm install *)",
+      "PowerShell(npm i *)",
       "Edit(.github/workflows/**)"
     ]
   }
